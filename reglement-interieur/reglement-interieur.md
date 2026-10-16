@@ -12,7 +12,28 @@ publiée sur le site.*
 |---|---|---|---|
 | Rouages | [rouages.fr](https://rouages.fr) | Rendre lisible le fonctionnement des institutions publiques à partir de sources publiques citées et vérifiées | [Charte éditoriale](charte-editoriale-rouages.md) |
 | Les rouages du net | [rouages.net](https://rouages.net) | Site pédagogique qui explique Internet, l'informatique et l'IA de manière animée, sans masquer la vraie technologie (CC BY-SA 4.0) | — |
-| Simitless | [simitless.com](https://simitless.com) | Plateforme sans code pour construire son propre système d'information. Projet : en libérer le code | `[À PRÉCISER : licence, calendrier]` |
+| Simitless | [simitless.org](https://simitless.org) | Plateforme sans code pour construire son propre système d'information. Nouvelle version libre publiée sur simitless.org (migration prévue dans les prochains mois) | `[À PRÉCISER : licence]` — voir ci-dessous |
+
+Ce sont trois projets distincts : Rouages et Les rouages du net partagent un
+nom mais pas leur objet ni leur équipe.
+
+### Projets ayant aussi une offre commerciale
+
+Simitless a une version commerciale hébergée (simitless.com), exploitée par
+`[À PRÉCISER : structure]`. Dans ce cas, et pour tout projet comparable :
+
+- la version libre (simitless.org) est le commun soutenu par l'association ;
+  l'offre commerciale n'en reçoit aucun financement ;
+- une convention (statuts, art. 16) encadre les relations avec l'exploitant
+  commercial : pas d'exclusivité, pas de droit de regard, prestations
+  éventuelles facturées au prix normal ;
+- l'association ne finance que des travaux utiles à la version libre et
+  publiés sous sa licence ; les fonctionnalités propres à l'offre hébergée
+  restent à la charge de l'exploitant ;
+- les personnes intéressées dans l'exploitant commercial se retirent de toute
+  décision concernant le projet (statuts, art. 16) ;
+- `[À DÉCIDER]` la titularité de la marque « Simitless » et des noms de
+  domaine.
 
 Un nouveau projet est accueilli par décision du conseil, sur proposition
 écrite précisant son objet, sa licence, ses responsables et son budget.

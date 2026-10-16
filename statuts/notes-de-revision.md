@@ -91,6 +91,16 @@ soient pas rémunérés, quelle que soit la forme du paiement. Trois voies :
    « direction de fait » : si tu décides de tout sans mandat, l'administration
    peut te considérer comme dirigeant quand même.
 
+**Cas Simitless.** La version libre (simitless.org) peut être soutenue par
+l'association ; la version commerciale hébergée (simitless.com) ne doit
+recevoir aucun financement, même indirect. Si tu as un intérêt dans
+l'exploitant commercial, l'association ne doit pas financer des travaux qui
+profitent surtout à cette offre : l'administration y verrait une gestion au
+profit d'un intérêt privé. Encadrement prévu au règlement intérieur
+(§ 1, « Projets ayant aussi une offre commerciale ») : convention, pas
+d'exclusivité, retrait des personnes intéressées de toute décision sur le
+projet. C'est un argument de plus pour la voie 3.
+
 `[À DÉCIDER]` : la voie 3 est la plus sûre au démarrage ; la voie 1 est
 possible si la rémunération reste modeste.
 

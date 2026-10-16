@@ -1,4 +1,4 @@
-# Charte éditoriale de Rouages
+# Charte éditoriale de Rouages (rouages.fr)
 
 *Annexe au règlement intérieur de Forge Commune. Reprend les règles qui
 figuraient à l'article 2 de la première version des statuts. Modifiable par le
@@ -7,7 +7,9 @@ générale.*
 
 Rouages (rouages.fr) rend lisible le fonctionnement des institutions
 publiques — qui décide, qui finance, qui exécute — à partir de sources
-publiques citées et vérifiées.
+publiques citées et vérifiées. Cette charte ne s'applique pas aux autres
+projets, notamment Les rouages du net (rouages.net), qui est un projet
+distinct.
 
 Dans tout ce qu'il publie, Rouages s'oblige à :
 

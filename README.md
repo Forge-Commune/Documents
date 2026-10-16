@@ -17,5 +17,11 @@ Documents administratifs de l'association **Forge Commune** (projet).
 - [`reglement-interieur/charte-editoriale-rouages.md`](reglement-interieur/charte-editoriale-rouages.md)
   — règles éditoriales propres à Rouages
 
+## Gouvernance
+
+- [`gouvernance/conseil-administration.md`](gouvernance/conseil-administration.md)
+  — constituer le premier conseil : profils, où chercher, message type,
+  démarche, points de vigilance
+
 Les passages marqués `[À DÉCIDER]` restent à trancher avant l'assemblée
 constitutive.
