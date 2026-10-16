@@ -1,6 +1,6 @@
 # Statuts de l'association Forge Commune
 
-*Projet de statuts — version 4 du 16 octobre 2026.*
+*Projet de statuts — version 5 du 16 octobre 2026.*
 *À compléter aux marques `[À DÉCIDER]` et à faire relire (juriste ou
 fédération d'associations) avant l'assemblée constitutive. Ce document n'est
 pas un conseil juridique. Les choix faits par rapport à la première version
@@ -59,6 +59,9 @@ que chacun peut utiliser, étudier, modifier et redistribuer.
 7. contribue à l'éducation au numérique et à la diffusion des connaissances
    scientifiques et techniques auprès de tous les publics.
 
+Le développement des communs libres est sa finalité première ; toutes ses
+autres activités y concourent.
+
 ### Article 3 — Principes
 
 Dans toutes ses activités, l'association s'oblige à :
@@ -73,10 +76,15 @@ Dans toutes ses activités, l'association s'oblige à :
    instances, de ses orientations, des projets qu'elle soutient et de
    l'emploi de ses ressources ; aucun financeur ni partenaire n'obtient de
    droit de regard sur ces décisions ni sur le contenu des projets
-   (articles 16 et 17).
+   (articles 16 et 17) ;
+5. **faire primer les communs** : lorsque l'intérêt des communs libres
+   s'oppose à celui d'un partenaire, d'un financeur ou d'un membre, l'intérêt
+   des communs prévaut, même au détriment d'un partenaire commercial.
 
-Chaque projet peut se doter d'une charte éditoriale propre, approuvée par le
-conseil d'administration et annexée au règlement intérieur.
+Les projets que l'association accompagne ou finance restent indépendants :
+ils conservent leur gouvernance et leurs règles propres, qui n'engagent pas
+l'association. Celle-ci ne leur applique que les conditions de ses
+conventions.
 
 ### Article 4 — Moyens d'action
 
@@ -257,29 +265,32 @@ peuvent être la même personne.
 Le président représente l'association dans tous les actes de la vie civile et
 en justice. Il peut déléguer ses pouvoirs à un autre membre du bureau par
 écrit. Représentant légal, il est directeur de la publication des sites et
-publications de l'association ; il peut désigner un codirecteur ou un
-responsable de la rédaction par projet.
+publications de l'association.
 
 Le trésorier tient les comptes et présente le rapport financier à
 l'assemblée.
 
 ### Article 16 — Conventions, partenaires et conflits d'intérêts
 
-L'association peut conclure des conventions avec des financeurs et avec des
-entreprises qui proposent des services fondés sur ses communs. Ces
-conventions :
+Toute personne peut exploiter, y compris commercialement, les communs de
+l'association dans le respect de leur licence. L'association peut en outre
+conclure des conventions avec des financeurs et avec des entreprises qui
+proposent des services fondés sur ces communs, notamment pour leur accorder
+une licence d'exploitation complémentaire (article 19). Ces conventions :
 
 - sont approuvées par le conseil d'administration et présentées à
   l'assemblée générale ;
 - ne confèrent **aucune exclusivité** sur les communs, qui restent sous
   licence libre pour tous ;
+- laissent l'association **seule maîtresse** des orientations et des
+  développements des communs, y compris lorsqu'ils desservent le partenaire ;
 - ne donnent **aucun droit de regard** sur ce que l'association publie ;
 - prévoient, pour le mécénat, une contrepartie limitée à la mention du nom du
   mécène.
 
 Aucun financeur, partenaire ou membre ne peut obtenir qu'une information soit
 publiée, retirée ou présentée d'une certaine façon, hors des cas prévus par la
-loi et par les procédures publiées sur les sites de l'association.
+loi et par la procédure de retrait publiée par l'association.
 
 Tout membre du conseil ou du bureau qui a un intérêt dans une décision —
 notamment comme dirigeant, associé, salarié ou prestataire d'un partenaire, ou
@@ -345,9 +356,9 @@ rémunéré est publié sous licence libre et que l'association reçoit les droi
 nécessaires à cette publication. Les contributions bénévoles sont reçues sous
 la licence du projet auquel elles sont apportées.
 
-L'association peut proposer d'autres licences en plus, mais ne peut céder les
-droits patrimoniaux qu'elle détient que sur décision de l'assemblée générale
-extraordinaire, et seulement à une personne morale **sans but lucratif**
+L'association peut proposer d'autres licences en plus, toujours non
+exclusives, mais ne peut céder les droits patrimoniaux qu'elle détient que
+sur décision de l'assemblée générale extraordinaire, et seulement à une personne morale **sans but lucratif**
 poursuivant un objet comparable, qui s'engage à maintenir les licences libres
 existantes.
 
@@ -355,8 +366,9 @@ existantes.
 
 Le conseil établit un règlement intérieur, approuvé par l'assemblée générale,
 qui précise les présents statuts, notamment : les critères de choix des
-projets soutenus, les règles de rétribution des contributions, les licences par défaut, les modalités de vote à distance, les
-chartes éditoriales des projets et la procédure de retrait des contenus.
+projets soutenus, les règles de rétribution des contributions, les licences
+par défaut, les modalités de vote à distance et la procédure de retrait des
+contenus.
 
 ## Titre V — Dissolution
 
