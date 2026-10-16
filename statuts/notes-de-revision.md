@@ -14,13 +14,14 @@ conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
 
 | Problème | Conséquence | Correction |
 |---|---|---|
-| L'objet décrivait surtout Rouages (lisibilité des institutions) | L'association n'aurait pas pu porter d'autres projets sans modifier ses statuts | Objet général : logiciels libres, contenus éducatifs, données ouvertes. **Aucun projet n'est cité dans les statuts** (v3) : la liste des projets vit dans le règlement intérieur |
+| L'objet décrivait surtout Rouages (lisibilité des institutions) | L'association n'aurait pas pu porter d'autres projets sans modifier ses statuts | Objet général : logiciels libres, contenus éducatifs, données ouvertes. **Aucun projet n'est cité** ni dans les statuts ni dans le règlement intérieur (v5) : c'est un portefeuille évolutif, publié sur le site |
 | La mission se limitait à produire des communs | Ne couvrait pas le rôle d'intermédiaire financier | **v3** : partenariats, recherche et gestion de subventions, financement de communs portés par l'association **ou par des tiers** (art. 2 et 4), encadré par l'article 17 |
 | L'accompagnement des porteurs de projets n'apparaissait pas | Pas de base pour conseiller ou incuber | **v4** : « accompagne, conseille et fait émerger » des projets (art. 2, point 4 ; art. 4) |
+| La priorité entre communs et partenaires n'était pas écrite | Un partenaire commercial aurait pu peser sur les développements | **v5** : les communs priment, même au détriment d'un partenaire (art. 3, point 5) ; l'association reste seule maîtresse des développements (art. 16) |
 | L'autonomie de décision était implicite | Un financeur aurait pu prétendre orienter l'association | **v4** : l'association décide seule de ses orientations, des projets soutenus et de l'emploi de ses ressources (art. 3, point 4) |
 | Aucune mention du **financement des contributeurs**, pourtant raison d'être de l'association | Rémunérer des développeurs aurait été hors objet, et risqué fiscalement | Nouvel **article 17 — Rétribution des contributions** |
 | Aucune mention de l'**éducation** | Perte d'un argument fort pour la reconnaissance d'intérêt général (caractère éducatif) | Objet élargi (art. 2, points 3 et 4) |
-| Règles éditoriales propres à Rouages (« pas d'opinion », nommer des personnes physiques…) gravées dans les statuts | Inadaptées à un projet logiciel ou pédagogique ; modifiables seulement en AGE | Déplacées dans une **charte éditoriale Rouages**, annexe du règlement intérieur |
+| Règles éditoriales propres à Rouages (« pas d'opinion », nommer des personnes physiques…) gravées dans les statuts | Inadaptées aux autres projets ; mélangeaient l'association et un projet | Supprimées. Les projets accompagnés sont **indépendants** et gardent leurs propres règles (art. 3) ; elles n'apparaissent ni dans les statuts ni dans le règlement intérieur |
 | Nom « Forge des communs » | Incohérent avec le domaine `forgecommune.fr` et l'organisation GitHub | Nom aligné : **Forge Commune** |
 | Directeur de publication « ou une autre personne désignée » | Pour une personne morale, la loi désigne le représentant légal (art. 93-2 de la loi du 29 juillet 1982) | Le président est directeur de publication ; possibilité de codirecteur / responsable de rédaction par projet |
 | « Gestion désintéressée » sans nuance | Bloquait toute rémunération d'un administrateur, y compris pour du travail de développement | Article 18 réécrit (voir § 3) |
@@ -91,15 +92,12 @@ soient pas rémunérés, quelle que soit la forme du paiement. Trois voies :
    « direction de fait » : si tu décides de tout sans mandat, l'administration
    peut te considérer comme dirigeant quand même.
 
-**Cas Simitless.** La version libre (simitless.org) peut être soutenue par
-l'association ; la version commerciale hébergée (simitless.com) ne doit
-recevoir aucun financement, même indirect. Si tu as un intérêt dans
-l'exploitant commercial, l'association ne doit pas financer des travaux qui
-profitent surtout à cette offre : l'administration y verrait une gestion au
-profit d'un intérêt privé. Encadrement prévu au règlement intérieur
-(§ 1, « Projets ayant aussi une offre commerciale ») : convention, pas
-d'exclusivité, retrait des personnes intéressées de toute décision sur le
-projet. C'est un argument de plus pour la voie 3.
+**Projets ayant une exploitation commerciale.** Un commun soutenu peut être
+exploité commercialement par un tiers, sous licence non exclusive.
+L'association ne finance que ce qui est publié sous licence libre, et décide
+seule des développements, même s'ils desservent l'exploitant (art. 3,
+point 5, et art. 16). Si tu as un intérêt dans un exploitant, tu te retires
+des décisions qui le concernent : un argument de plus pour la voie 3.
 
 `[À DÉCIDER]` : la voie 3 est la plus sûre au démarrage ; la voie 1 est
 possible si la rémunération reste modeste.

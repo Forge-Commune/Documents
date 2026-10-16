@@ -9,9 +9,8 @@ rend crédible l'**indépendance** de l'association (statuts, art. 3 et 17)
 auprès des financeurs, et sa **gestion désintéressée** auprès de
 l'administration fiscale.
 
-Lorsque le fondateur est aussi contributeur rémunérable et lié à des
-projets soutenus — par exemple à l'exploitant de l'offre commerciale de
-Simitless — un conseil composé de personnes **réellement indépendantes**,
+Lorsque le fondateur est aussi contributeur rémunérable, ou lié à un
+exploitant commercial d'un commun soutenu, un conseil composé de personnes **réellement indépendantes**,
 capables de dire non, protège le projet. Voir [`../statuts/notes-de-revision.md`](../statuts/notes-de-revision.md), § 3.
 
 ## 2. Taille et équilibre
@@ -52,7 +51,7 @@ Une même personne peut couvrir deux lignes.
 ## 5. Où chercher
 
 - **Son réseau proche, mais pas seulement** : collègues, anciens clients,
-  contributeurs de Rouages, des Rouages du net et de Simitless.
+  contributeurs des projets accompagnés.
 - **Plateformes de bénévolat de compétences** : France Bénévolat, Tous
   Bénévoles, Passerelles & Compétences, la plateforme « Je veux aider ».
 - **Écosystème du libre et des communs** : April, Framasoft, La Quadrature
@@ -75,8 +74,7 @@ Une même personne peut couvrir deux lignes.
 > personnes qui font des logiciels libres et des contenus éducatifs libres :
 > nous nouons des partenariats, gérons les subventions et le mécénat, et
 > rémunérons les contributeurs selon des règles publiques. Les premiers
-> projets sont Rouages (rouages.fr), Les rouages du net (rouages.net) et
-> Simitless (simitless.org).
+> projets accompagnés sont présentés sur forgecommune.fr.
 >
 > Je cherche quatre ou cinq personnes indépendantes pour former le premier
 > conseil d'administration. Ton expérience en [domaine] serait précieuse,
