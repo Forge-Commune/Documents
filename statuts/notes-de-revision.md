@@ -14,7 +14,8 @@ conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
 
 | Problème | Conséquence | Correction |
 |---|---|---|
-| L'objet décrivait surtout Rouages (lisibilité des institutions) | L'association n'aurait pas pu porter d'autres projets sans modifier ses statuts | Objet général : logiciels libres, contenus éducatifs, données ouvertes. Rouages cité au préambule, à titre non limitatif |
+| L'objet décrivait surtout Rouages (lisibilité des institutions) | L'association n'aurait pas pu porter d'autres projets sans modifier ses statuts | Objet général : logiciels libres, contenus éducatifs, données ouvertes. **Aucun projet n'est cité dans les statuts** (v3) : la liste des projets vit dans le règlement intérieur |
+| La mission se limitait à produire des communs | Ne couvrait pas le rôle d'intermédiaire financier | **v3** : partenariats, recherche et gestion de subventions, financement de communs portés par l'association **ou par des tiers** (art. 2 et 4), encadré par l'article 17 |
 | Aucune mention du **financement des contributeurs**, pourtant raison d'être de l'association | Rémunérer des développeurs aurait été hors objet, et risqué fiscalement | Nouvel **article 17 — Rétribution des contributions** |
 | Aucune mention de l'**éducation** | Perte d'un argument fort pour la reconnaissance d'intérêt général (caractère éducatif) | Objet élargi (art. 2, points 3 et 4) |
 | Règles éditoriales propres à Rouages (« pas d'opinion », nommer des personnes physiques…) gravées dans les statuts | Inadaptées à un projet logiciel ou pédagogique ; modifiables seulement en AGE | Déplacées dans une **charte éditoriale Rouages**, annexe du règlement intérieur |
@@ -49,6 +50,24 @@ Rémunérer des personnes est tout à fait possible pour une association loi
 indépendants) et le contrat de travail à temps partiel, avec un barème public
 par type de tâche, décidé par un comité de rétribution dont le bénéficiaire
 est exclu.
+
+### Financer des projets portés par des tiers
+
+Depuis la v3, l'association peut financer des communs qu'elle ne porte pas
+elle-même. C'est utile, mais deux règles protègent sa capacité à délivrer des
+reçus fiscaux :
+
+- ⚠️ **Pas de « boîte aux lettres »** : une association qui se contente de
+  reverser des dons à un tiers choisi par le donateur ne peut pas émettre de
+  reçu. Elle doit décider elle-même, selon ses critères, quels projets elle
+  soutient, et contrôler l'emploi des fonds. D'où l'article 17 : critères
+  publiés, convention avec chaque projet, justificatifs, contrôle.
+- Les fonds sont versés **aux personnes qui font le travail** (contrat,
+  facture, droits d'auteur), ou à une structure d'intérêt général qui porte
+  le projet ; jamais à une entreprise sans contrepartie de travail.
+- Pour les subventions, l'association est **responsable de leur emploi**
+  devant le financeur (compte rendu financier, art. 10 de la loi du 12 avril
+  2000) même quand le travail est fait par d'autres.
 
 ## 3. ⚠️ Si tu es à la fois fondateur, administrateur et développeur payé
 

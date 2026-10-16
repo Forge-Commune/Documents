@@ -1,6 +1,6 @@
 # Statuts de l'association Forge Commune
 
-*Projet de statuts — version 2 du 15 octobre 2026.*
+*Projet de statuts — version 3 du 16 octobre 2026.*
 *À compléter aux marques `[À DÉCIDER]` et à faire relire (juriste ou
 fédération d'associations) avant l'assemblée constitutive. Ce document n'est
 pas un conseil juridique. Les choix faits par rapport à la première version
@@ -12,14 +12,14 @@ sont expliqués dans [`notes-de-revision.md`](notes-de-revision.md).*
 
 Des logiciels, des contenus éducatifs et des données sont utilisés par tous,
 mais le travail de ceux qui les produisent et les entretiennent est rarement
-financé. Forge Commune est créée pour réunir des moyens — mécénat,
-subventions, dons, prestations — et les reverser, selon des règles publiques,
-aux personnes qui contribuent à ces communs, tout en construisant une base
-technique et pédagogique libre accessible à tous.
+financé. Les personnes et les petites équipes qui font ces communs n'ont
+souvent ni le temps ni la structure pour nouer des partenariats, monter des
+dossiers de subvention ou recevoir du mécénat.
 
-À sa fondation, l'association porte le projet **Rouages** (rouages.fr et
-rouages.net). Cette mention n'est pas limitative : la liste des projets est
-tenue à jour par le conseil d'administration et publiée.
+Forge Commune est créée pour remplir ce rôle : réunir des moyens, les gérer
+avec rigueur et les reverser, selon des règles publiques, aux personnes qui
+contribuent à ces communs, tout en construisant une base technique et
+pédagogique libre accessible à tous.
 
 ## Titre I — Constitution, objet, siège, durée
 
@@ -31,20 +31,29 @@ ayant pour titre **Forge Commune**.
 
 ### Article 2 — Objet
 
-L'association a pour objet de favoriser le développement, l'entretien et la
-diffusion de **communs numériques et éducatifs d'intérêt général** : logiciels
-libres, contenus éducatifs libres et données ouvertes, que chacun peut
-utiliser, étudier, modifier et redistribuer.
+L'association a pour objet de **financer et favoriser le développement,
+l'entretien et la diffusion de communs numériques et éducatifs d'intérêt
+général** : logiciels libres, contenus éducatifs libres et données ouvertes,
+que chacun peut utiliser, étudier, modifier et redistribuer.
 
 À ce titre, elle :
 
-1. conçoit, produit, maintient et diffuse de tels communs, seule ou avec
+1. noue des **partenariats** avec des personnes publiques et privées —
+   collectivités, administrations, fondations, établissements
+   d'enseignement et de recherche, entreprises, autres associations — pour
+   financer et réaliser des communs ;
+2. recherche, sollicite et **gère des subventions**, des fonds de mécénat et
+   des dons, et en assure le suivi, l'emploi et la justification auprès des
+   financeurs ;
+3. **finance le développement de communs**, qu'elle les porte elle-même ou
+   qu'ils soient portés par des tiers, en rémunérant le travail des personnes
+   qui y contribuent selon des règles publiques et transparentes
+   (article 17) ;
+4. conçoit, produit, maintient et diffuse de tels communs, seule ou avec
    d'autres ;
-2. finance le travail des personnes qui y contribuent, selon des règles
-   publiques et transparentes (article 17) ;
-3. constitue et met à disposition de tous une base technique et pédagogique
+5. constitue et met à disposition de tous une base technique et pédagogique
    libre : outils, documentation, supports de formation ;
-4. contribue à l'éducation au numérique et à la diffusion des connaissances
+6. contribue à l'éducation au numérique et à la diffusion des connaissances
    scientifiques et techniques auprès de tous les publics.
 
 ### Article 3 — Principes
@@ -73,8 +82,12 @@ Pour réaliser son objet, l'association peut notamment :
 - collecter, retraiter et republier des données publiques, dans le respect de
   leurs licences et de la protection des données personnelles ;
 - organiser des contributions ouvertes et rétribuer les contributeurs ;
-- solliciter des subventions, recevoir des dons et du mécénat, lancer des
-  campagnes de financement participatif ;
+- solliciter des subventions, y compris en réponse à des appels à projets
+  nationaux ou européens, seule ou en consortium, et en assurer la gestion ;
+- recevoir des dons et du mécénat, lancer des campagnes de financement
+  participatif, y compris affectés à un projet déterminé ;
+- accompagner des projets de communs dans la recherche et la gestion de leurs
+  financements ;
 - réaliser des prestations conformes à son objet ;
 - conclure des conventions avec des personnes publiques ou privées, dans les
   conditions de l'article 16 ;
@@ -267,11 +280,18 @@ comme bénéficiaire d'une rétribution au titre de l'article 17 — le déclare
 ne prend part **ni à la délibération ni au vote** sur cette décision. La
 déclaration et l'abstention sont portées au procès-verbal.
 
-### Article 17 — Rétribution des contributions
+### Article 17 — Soutien aux projets et rétribution des contributions
+
+L'association choisit les projets qu'elle soutient selon des critères
+publiés, au regard de son objet et de ses principes. Elle décide elle-même de
+l'emploi des fonds qu'elle reçoit, y compris lorsqu'un financeur souhaite les
+affecter à un projet : elle conclut avec chaque projet soutenu une
+convention qui précise les travaux financés, leur calendrier et les
+justificatifs attendus, et en contrôle la bonne exécution.
 
 L'association peut rémunérer des personnes, membres ou non, pour un travail
-effectif de contribution aux communs qu'elle porte : développement,
-maintenance, rédaction, conception pédagogique, traduction, graphisme,
+effectif de contribution aux communs qu'elle porte ou qu'elle finance :
+développement, maintenance, rédaction, conception pédagogique, traduction, graphisme,
 animation de communauté, notamment.
 
 Cette rémunération prend la forme d'un contrat de travail, d'une prestation de
@@ -327,8 +347,8 @@ existantes.
 ### Article 20 — Règlement intérieur
 
 Le conseil établit un règlement intérieur, approuvé par l'assemblée générale,
-qui précise les présents statuts, notamment : les règles de rétribution des
-contributions, les licences par défaut, les modalités de vote à distance, les
+qui précise les présents statuts, notamment : les critères de choix des
+projets soutenus, les règles de rétribution des contributions, les licences par défaut, les modalités de vote à distance, les
 chartes éditoriales des projets et la procédure de retrait des contenus.
 
 ## Titre V — Dissolution

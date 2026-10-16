@@ -13,6 +13,20 @@
 Un nouveau projet est accueilli par décision du conseil, sur proposition
 écrite précisant son objet, sa licence, ses responsables et son budget.
 
+### Critères de choix des projets soutenus (statuts, art. 17)
+
+`[À DÉCIDER]` — pistes :
+
+- publication sous une licence libre reconnue (OSI, FSF ou Creative Commons
+  BY / BY-SA) ;
+- intérêt général et public bénéficiaire identifié ;
+- gouvernance ouverte aux contributions extérieures ;
+- capacité à rendre compte des travaux financés ;
+- absence de conflit d'intérêts non déclaré avec les membres du conseil.
+
+Chaque projet soutenu signe une convention : travaux financés, calendrier,
+montant, justificatifs, mention des financeurs.
+
 ## 2. Licences par défaut
 
 | Type | Licence par défaut |
