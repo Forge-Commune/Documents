@@ -5,10 +5,14 @@
 
 ## 1. Projets portés par l'association
 
+*La liste des projets ne figure pas dans les statuts ; elle est tenue ici et
+publiée sur le site.*
+
 | Projet | Site | Description | Charte |
 |---|---|---|---|
 | Rouages | [rouages.fr](https://rouages.fr) | Rendre lisible le fonctionnement des institutions publiques à partir de sources publiques citées et vérifiées | [Charte éditoriale](charte-editoriale-rouages.md) |
-| Rouages | [rouages.net](https://rouages.net) | `[À PRÉCISER]` | — |
+| Les rouages du net | [rouages.net](https://rouages.net) | Site pédagogique qui explique Internet, l'informatique et l'IA de manière animée, sans masquer la vraie technologie (CC BY-SA 4.0) | — |
+| Simitless | [simitless.com](https://simitless.com) | Plateforme sans code pour construire son propre système d'information. Projet : en libérer le code | `[À PRÉCISER : licence, calendrier]` |
 
 Un nouveau projet est accueilli par décision du conseil, sur proposition
 écrite précisant son objet, sa licence, ses responsables et son budget.

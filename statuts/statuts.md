@@ -1,6 +1,6 @@
 # Statuts de l'association Forge Commune
 
-*Projet de statuts — version 3 du 16 octobre 2026.*
+*Projet de statuts — version 4 du 16 octobre 2026.*
 *À compléter aux marques `[À DÉCIDER]` et à faire relire (juriste ou
 fédération d'associations) avant l'assemblée constitutive. Ce document n'est
 pas un conseil juridique. Les choix faits par rapport à la première version
@@ -49,11 +49,14 @@ que chacun peut utiliser, étudier, modifier et redistribuer.
    qu'ils soient portés par des tiers, en rémunérant le travail des personnes
    qui y contribuent selon des règles publiques et transparentes
    (article 17) ;
-4. conçoit, produit, maintient et diffuse de tels communs, seule ou avec
+4. **accompagne, conseille et fait émerger** des projets de communs : aide à
+   la structuration, au choix des licences, à la gouvernance, à la recherche
+   de financements et de partenaires ;
+5. conçoit, produit, maintient et diffuse de tels communs, seule ou avec
    d'autres ;
-5. constitue et met à disposition de tous une base technique et pédagogique
+6. constitue et met à disposition de tous une base technique et pédagogique
    libre : outils, documentation, supports de formation ;
-6. contribue à l'éducation au numérique et à la diffusion des connaissances
+7. contribue à l'éducation au numérique et à la diffusion des connaissances
    scientifiques et techniques auprès de tous les publics.
 
 ### Article 3 — Principes
@@ -66,8 +69,11 @@ Dans toutes ses activités, l'association s'oblige à :
    rétribuée pour sa contribution, qu'elle soit membre ou non ;
 3. **être transparente** : ses comptes, ses sources de financement et les
    règles de rétribution des contributions sont publiés chaque année ;
-4. **préserver son indépendance** : aucun financeur ni partenaire n'obtient
-   de droit de regard sur le contenu des projets (article 16).
+4. **préserver son indépendance** : l'association décide seule, par ses
+   instances, de ses orientations, des projets qu'elle soutient et de
+   l'emploi de ses ressources ; aucun financeur ni partenaire n'obtient de
+   droit de regard sur ces décisions ni sur le contenu des projets
+   (articles 16 et 17).
 
 Chaque projet peut se doter d'une charte éditoriale propre, approuvée par le
 conseil d'administration et annexée au règlement intérieur.
@@ -86,8 +92,9 @@ Pour réaliser son objet, l'association peut notamment :
   nationaux ou européens, seule ou en consortium, et en assurer la gestion ;
 - recevoir des dons et du mécénat, lancer des campagnes de financement
   participatif, y compris affectés à un projet déterminé ;
-- accompagner des projets de communs dans la recherche et la gestion de leurs
-  financements ;
+- accompagner et conseiller des porteurs de projets de communs, organiser
+  des appels à projets, des résidences ou des programmes d'incubation pour en
+  faire émerger de nouveaux ;
 - réaliser des prestations conformes à son objet ;
 - conclure des conventions avec des personnes publiques ou privées, dans les
   conditions de l'article 16 ;
