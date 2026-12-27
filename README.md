@@ -21,6 +21,8 @@ Documents administratifs de l'association **Forge Commune** (projet).
 - [`gouvernance/conseil-administration.md`](gouvernance/conseil-administration.md)
   — constituer le premier conseil : profils, où chercher, message type,
   démarche, points de vigilance
+- [`gouvernance/appel-a-interet.md`](gouvernance/appel-a-interet.md) — lancer
+  l'appel à intérêt : messages prêts à publier, diffusion, suivi des réponses
 
 Les passages marqués `[À DÉCIDER]` restent à trancher avant l'assemblée
 constitutive.
