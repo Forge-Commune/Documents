@@ -80,17 +80,28 @@ délivrer des reçus fiscaux et échapper aux impôts commerciaux) suppose que
 soient pas rémunérés, quelle que soit la forme du paiement. Trois voies :
 
 1. **Tolérance fiscale** : un dirigeant peut être rémunéré jusqu'aux **3/4
-   du SMIC** brut mensuel sans remettre en cause le caractère désintéressé.
+   du SMIC** brut mensuel sans remettre en cause le caractère désintéressé. Le
+   plafond compte **tout** ce que l'association lui verse, y compris pour du
+   développement sans rapport avec son mandat.
 2. **Article 261-7-1°-d du CGI** : rémunération au-delà, possible seulement
    si les **ressources propres** (hors subventions publiques), en moyenne sur
    trois exercices, dépassent 200 000 € (un dirigeant), 500 000 € (deux) ou
-   1 000 000 € (trois), avec une clause statutaire, une élection régulière et
-   des comptes transparents. L'article 18 contient cette clause en **option**.
+   1 000 000 € (trois). Il faut aussi une clause statutaire, un vote aux deux
+   tiers hors sa présence et un commissaire aux comptes. Impossible avant la
+   **quatrième année** d'existence. L'article 18 contient cette clause en **option**.
 3. **Ne pas siéger au conseil** : rester membre fondateur, être salarié ou
    prestataire, et laisser le conseil à d'autres personnes de confiance. Un
-   salarié peut assister au conseil avec voix consultative. ⚠️ Attention à la
+   salarié peut assister au conseil avec voix consultative. L'administration
+   admet même, en principe, que des salariés y siègent s'ils ne dépassent pas
+   le quart des membres, n'ont pas un rôle prépondérant et ne sont pas au
+   bureau. ⚠️ Attention à la
    « direction de fait » : si tu décides de tout sans mandat, l'administration
    peut te considérer comme dirigeant quand même.
+
+Source : [BOI-IS-CHAMP-10-50-10-20](https://bofip.impots.gouv.fr/bofip/2358-PGP.html/identifiant=BOI-IS-CHAMP-10-50-10-20-20170607),
+§ 100 à 450, consulté le 27 décembre 2026. L'article 261 du CGI est en cours
+de transfert vers un autre code (ordonnance du 17 décembre 2025) : vérifier la
+référence avant de signer les statuts.
 
 **Projets ayant une exploitation commerciale.** Un commun soutenu peut être
 exploité commercialement par un tiers, sous licence non exclusive.
