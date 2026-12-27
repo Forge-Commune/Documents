@@ -114,8 +114,9 @@ connaissances ajoutées à l'objet renforcent le dossier.
 
 ⚠️ **Demander un rescrit fiscal** (art. L80 C du livre des procédures
 fiscales) avant d'émettre le premier reçu : l'administration a six mois pour
-répondre. Émettre des reçus à tort expose à une amende égale à 20 % des
-sommes indûment mentionnées. Les associations qui émettent des reçus doivent
+répondre. Délivrer sciemment des reçus irréguliers expose à une amende dont le
+taux est celui de la réduction d'impôt en cause (soit 66 % ou 60 % dans les
+cas ci-dessus), appliqué aux sommes indûment mentionnées (art. 1740 A CGI). Les associations qui émettent des reçus doivent
 aussi déclarer chaque année le montant des dons reçus.
 
 Les prestations et conventions avec des entreprises (art. 16) sont des
