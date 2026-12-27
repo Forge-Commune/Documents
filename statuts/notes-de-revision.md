@@ -10,7 +10,7 @@ impôts (rescrit).*
 
 La v1 était solide sur la forme (structure classique loi 1901, clauses de
 conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
-été écrite **pour Rouages**, pas pour l'association que tu décris :
+été écrite **pour Rouages**, pas pour une association qui finance des communs :
 
 | Problème | Conséquence | Correction |
 |---|---|---|
@@ -23,7 +23,7 @@ conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
 | Aucune mention de l'**éducation** | Perte d'un argument fort pour la reconnaissance d'intérêt général (caractère éducatif) | Objet élargi (art. 2, points 3 et 4) |
 | Règles éditoriales propres à Rouages (« pas d'opinion », nommer des personnes physiques…) gravées dans les statuts | Inadaptées aux autres projets ; mélangeaient l'association et un projet | Supprimées. Les projets accompagnés sont **indépendants** et gardent leurs propres règles (art. 3) ; elles n'apparaissent ni dans les statuts ni dans le règlement intérieur |
 | Nom « Forge des communs » | Incohérent avec le domaine `forgecommune.fr` et l'organisation GitHub | Nom aligné : **Forge Commune** |
-| Directeur de publication « ou une autre personne désignée » | Pour une personne morale, la loi désigne le représentant légal (art. 93-2 de la loi du 29 juillet 1982) | Le président est directeur de publication ; possibilité de codirecteur / responsable de rédaction par projet |
+| Directeur de publication « ou une autre personne désignée » | Pour une personne morale, la loi désigne le représentant légal (art. 93-2 de la loi du 29 juillet 1982) | Le président est directeur de publication |
 | « Gestion désintéressée » sans nuance | Bloquait toute rémunération d'un administrateur, y compris pour du travail de développement | Article 18 réécrit (voir § 3) |
 | Pas d'exercice comptable, pas de transparence financière | Attendu par les financeurs publics et les mécènes | Article 12 |
 | Pas de clause sur les droits d'auteur du travail rémunéré | Un prestataire ou un auteur reste titulaire de ses droits sans écrit | Article 19, 2e alinéa |
@@ -72,7 +72,7 @@ reçus fiscaux :
   devant le financeur (compte rendu financier, art. 10 de la loi du 12 avril
   2000) même quand le travail est fait par d'autres.
 
-## 3. ⚠️ Si tu es à la fois fondateur, administrateur et développeur payé
+## 3. ⚠️ Être à la fois fondateur, administrateur et contributeur payé
 
 C'est le point le plus délicat. La gestion désintéressée (condition pour
 délivrer des reçus fiscaux et échapper aux impôts commerciaux) suppose que
@@ -94,9 +94,8 @@ soient pas rémunérés, quelle que soit la forme du paiement. Trois voies :
    salarié peut assister au conseil avec voix consultative. L'administration
    admet même, en principe, que des salariés y siègent s'ils ne dépassent pas
    le quart des membres, n'ont pas un rôle prépondérant et ne sont pas au
-   bureau. ⚠️ Attention à la
-   « direction de fait » : si tu décides de tout sans mandat, l'administration
-   peut te considérer comme dirigeant quand même.
+   bureau. ⚠️ Attention à la « direction de fait » : l'administration peut
+   considérer comme dirigeant celui qui décide de tout, même sans mandat.
 
 Source : [BOI-IS-CHAMP-10-50-10-20](https://bofip.impots.gouv.fr/bofip/2358-PGP.html/identifiant=BOI-IS-CHAMP-10-50-10-20-20170607),
 § 100 à 450, consulté le 27 décembre 2026. L'article 261 du CGI est en cours
@@ -107,8 +106,8 @@ référence avant de signer les statuts.
 exploité commercialement par un tiers, sous licence non exclusive.
 L'association ne finance que ce qui est publié sous licence libre, et décide
 seule des développements, même s'ils desservent l'exploitant (art. 3,
-point 5, et art. 16). Si tu as un intérêt dans un exploitant, tu te retires
-des décisions qui le concernent : un argument de plus pour la voie 3.
+point 5, et art. 16). Toute personne qui a un intérêt dans un exploitant
+se retire des décisions qui le concernent : un argument de plus pour la voie 3.
 
 `[À DÉCIDER]` : la voie 3 est la plus sûre au démarrage ; la voie 1 est
 possible si la rémunération reste modeste.

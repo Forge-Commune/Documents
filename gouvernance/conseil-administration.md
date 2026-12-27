@@ -61,8 +61,7 @@ Une même personne peut couvrir deux lignes.
   associations d'enseignants, laboratoires de recherche en informatique.
 - **ESS** : maisons des associations, Mouvement associatif régional,
   incubateurs ESS, réseaux de France Active.
-- **Événements** : Capitole du Libre, JDLL, Paris Open Source Summit,
-  rencontres locales du libre.
+- **Événements** : Capitole du Libre, JDLL, rencontres locales du libre.
 
 ## 6. Message type
 
