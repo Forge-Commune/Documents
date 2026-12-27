@@ -10,7 +10,7 @@ impôts (rescrit).*
 
 La v1 était solide sur la forme (structure classique loi 1901, clauses de
 conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
-été écrite **pour Rouages**, pas pour l'association que tu décris :
+été écrite **pour Rouages**, pas pour une association qui finance des communs :
 
 | Problème | Conséquence | Correction |
 |---|---|---|
@@ -23,7 +23,7 @@ conflit d'intérêts, protection des communs à la dissolution). Mais elle avait
 | Aucune mention de l'**éducation** | Perte d'un argument fort pour la reconnaissance d'intérêt général (caractère éducatif) | Objet élargi (art. 2, points 3 et 4) |
 | Règles éditoriales propres à Rouages (« pas d'opinion », nommer des personnes physiques…) gravées dans les statuts | Inadaptées aux autres projets ; mélangeaient l'association et un projet | Supprimées. Les projets accompagnés sont **indépendants** et gardent leurs propres règles (art. 3) ; elles n'apparaissent ni dans les statuts ni dans le règlement intérieur |
 | Nom « Forge des communs » | Incohérent avec le domaine `forgecommune.fr` et l'organisation GitHub | Nom aligné : **Forge Commune** |
-| Directeur de publication « ou une autre personne désignée » | Pour une personne morale, la loi désigne le représentant légal (art. 93-2 de la loi du 29 juillet 1982) | Le président est directeur de publication ; possibilité de codirecteur / responsable de rédaction par projet |
+| Directeur de publication « ou une autre personne désignée » | Pour une personne morale, la loi désigne le représentant légal (art. 93-2 de la loi du 29 juillet 1982) | Le président est directeur de publication |
 | « Gestion désintéressée » sans nuance | Bloquait toute rémunération d'un administrateur, y compris pour du travail de développement | Article 18 réécrit (voir § 3) |
 | Pas d'exercice comptable, pas de transparence financière | Attendu par les financeurs publics et les mécènes | Article 12 |
 | Pas de clause sur les droits d'auteur du travail rémunéré | Un prestataire ou un auteur reste titulaire de ses droits sans écrit | Article 19, 2e alinéa |
@@ -72,7 +72,7 @@ reçus fiscaux :
   devant le financeur (compte rendu financier, art. 10 de la loi du 12 avril
   2000) même quand le travail est fait par d'autres.
 
-## 3. ⚠️ Si tu es à la fois fondateur, administrateur et développeur payé
+## 3. ⚠️ Être à la fois fondateur, administrateur et contributeur payé
 
 C'est le point le plus délicat. La gestion désintéressée (condition pour
 délivrer des reçus fiscaux et échapper aux impôts commerciaux) suppose que
@@ -80,24 +80,34 @@ délivrer des reçus fiscaux et échapper aux impôts commerciaux) suppose que
 soient pas rémunérés, quelle que soit la forme du paiement. Trois voies :
 
 1. **Tolérance fiscale** : un dirigeant peut être rémunéré jusqu'aux **3/4
-   du SMIC** brut mensuel sans remettre en cause le caractère désintéressé.
+   du SMIC** brut mensuel sans remettre en cause le caractère désintéressé. Le
+   plafond compte **tout** ce que l'association lui verse, y compris pour du
+   développement sans rapport avec son mandat.
 2. **Article 261-7-1°-d du CGI** : rémunération au-delà, possible seulement
    si les **ressources propres** (hors subventions publiques), en moyenne sur
    trois exercices, dépassent 200 000 € (un dirigeant), 500 000 € (deux) ou
-   1 000 000 € (trois), avec une clause statutaire, une élection régulière et
-   des comptes transparents. L'article 18 contient cette clause en **option**.
+   1 000 000 € (trois). Il faut aussi une clause statutaire, un vote aux deux
+   tiers hors sa présence et un commissaire aux comptes. Impossible avant la
+   **quatrième année** d'existence. L'article 18 contient cette clause en **option**.
 3. **Ne pas siéger au conseil** : rester membre fondateur, être salarié ou
    prestataire, et laisser le conseil à d'autres personnes de confiance. Un
-   salarié peut assister au conseil avec voix consultative. ⚠️ Attention à la
-   « direction de fait » : si tu décides de tout sans mandat, l'administration
-   peut te considérer comme dirigeant quand même.
+   salarié peut assister au conseil avec voix consultative. L'administration
+   admet même, en principe, que des salariés y siègent s'ils ne dépassent pas
+   le quart des membres, n'ont pas un rôle prépondérant et ne sont pas au
+   bureau. ⚠️ Attention à la « direction de fait » : l'administration peut
+   considérer comme dirigeant celui qui décide de tout, même sans mandat.
+
+Source : [BOI-IS-CHAMP-10-50-10-20](https://bofip.impots.gouv.fr/bofip/2358-PGP.html/identifiant=BOI-IS-CHAMP-10-50-10-20-20170607),
+§ 100 à 450, consulté le 27 décembre 2026. L'article 261 du CGI est en cours
+de transfert vers un autre code (ordonnance du 17 décembre 2025) : vérifier la
+référence avant de signer les statuts.
 
 **Projets ayant une exploitation commerciale.** Un commun soutenu peut être
 exploité commercialement par un tiers, sous licence non exclusive.
 L'association ne finance que ce qui est publié sous licence libre, et décide
 seule des développements, même s'ils desservent l'exploitant (art. 3,
-point 5, et art. 16). Si tu as un intérêt dans un exploitant, tu te retires
-des décisions qui le concernent : un argument de plus pour la voie 3.
+point 5, et art. 16). Toute personne qui a un intérêt dans un exploitant
+se retire des décisions qui le concernent : un argument de plus pour la voie 3.
 
 `[À DÉCIDER]` : la voie 3 est la plus sûre au démarrage ; la voie 1 est
 possible si la rémunération reste modeste.
@@ -114,8 +124,9 @@ connaissances ajoutées à l'objet renforcent le dossier.
 
 ⚠️ **Demander un rescrit fiscal** (art. L80 C du livre des procédures
 fiscales) avant d'émettre le premier reçu : l'administration a six mois pour
-répondre. Émettre des reçus à tort expose à une amende égale à 20 % des
-sommes indûment mentionnées. Les associations qui émettent des reçus doivent
+répondre. Délivrer sciemment des reçus irréguliers expose à une amende dont le
+taux est celui de la réduction d'impôt en cause (soit 66 % ou 60 % dans les
+cas ci-dessus), appliqué aux sommes indûment mentionnées (art. 1740 A CGI). Les associations qui émettent des reçus doivent
 aussi déclarer chaque année le montant des dons reçus.
 
 Les prestations et conventions avec des entreprises (art. 16) sont des
